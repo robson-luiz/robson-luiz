@@ -10,6 +10,11 @@
     <img src="https://user-images.githubusercontent.com/20735034/149609991-58c03c8f-be3d-4ef2-b790-b5be58d99aee.png" width="22px" alt="Hotmail"/>
   </a>
 </p>
+<div align="center">
+
+🌐 [Portfolio / Portfólio](https://robsonlsantos.com) · 💼 [Workana](https://www.workana.com/freelancer/35965de6638349be5842e72c35a0f926) · 💼 [Freelancer.com](https://www.freelancer.com/u/robson29)
+
+</div>
 <hr>
 
 <!-- Title -->
@@ -24,6 +29,7 @@ Web developer with 9 years of experience in PHP, Laravel, Tailwind CSS, MySQL, H
 Desenvolvedor web com 9 anos de experiência em PHP, Laravel, Tailwind CSS, MySQL, HTML5, CSS3, Bootstrap e JavaScript, construindo sistemas como o FM System e websites. De janeiro de 2020 a março de 2026, prestei serviços remotamente à Celke: edição de videoaulas, suporte aos alunos, sistemas internos e o site da Celke — e, com o tempo, a nova plataforma educacional em Laravel, desenvolvida entre 2024 e 2025 e colocada em produção para os alunos. **Utilizo ferramentas de IA como GitHub Copilot (incluindo modelos Claude Sonnet), ChatGPT, Gemini e Grok para potencializar a produtividade, sempre revisando o código gerado.** Meus projetos recentes são estudos para demonstrar habilidades, complementando trabalhos freelancers privados.
 
 </div>
+<p align="center"><strong>Currently:</strong> Freelance PHP/Laravel developer working remotely from São Paulo, Brazil (UTC-3) — open to remote contracts and projects.<br><strong>Atualmente:</strong> Desenvolvedor PHP/Laravel freelancer, remoto de São Paulo (UTC-3) — aberto a contratos e projetos remotos.</p>
 
 <!-- Technical Skills -->
 <h3 align="center"><strong>Technical Skills / Habilidades Técnicas: 💻</strong></h3>
@@ -83,6 +89,23 @@ Desenvolvedor web com 9 anos de experiência em PHP, Laravel, Tailwind CSS, MySQ
   <a href="https://getcomposer.org/" target="_blank">
     <img height="30" src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
   </a>
+</p>
+
+<!-- Featured Projects -->
+<h3 align="center"><strong>Featured Projects / Projetos em Destaque: 🚀</strong></h3>
+<p align="center">
+  <strong><a href="https://github.com/robson-luiz/fm-system-v2-laravel">FM System</a></strong> — Personal finance manager in Laravel 12 (flexible installments, 2FA, charts dashboard, cash-flow analysis). A personal project in progress, built for my own use — not a SaaS.<br>
+  <em>Gerenciador financeiro pessoal em Laravel 12 (parcelas flexíveis, 2FA, dashboard com gráficos, fluxo de caixa). Projeto pessoal em evolução, para uso próprio — não é um SaaS.</em><br><br>
+  <strong><a href="https://github.com/robson-luiz/simplepage">SimplePage</a></strong> — Institutional website with an administrative panel (CMS) in pure PHP and MySQL: user management with access levels, services CRUD, content editor and image upload.<br>
+  <em>Site institucional com painel administrativo (CMS) em PHP puro e MySQL: usuários com níveis de acesso, CRUD de serviços, editor de conteúdo e upload de imagens.</em><br><br>
+  <strong><a href="https://github.com/robson-luiz/blog-pessoal-php">Blog Pessoal / Personal Blog</a></strong> — Personal blog in PHP with post/category management, comments and search.<br>
+  <em>Blog pessoal em PHP com gerenciamento de posts e categorias, comentários e busca.</em><br><br>
+  <strong><a href="https://persontrainer.netlify.app">Personal Trainer Landing Page</a></strong> — Conversion landing page in HTML5, CSS3 and JavaScript with a direct WhatsApp call to action. <a href="https://persontrainer.netlify.app">Live</a>.<br>
+  <em>Landing page de conversão em HTML5, CSS3 e JavaScript com chamada direta para o WhatsApp. <a href="https://persontrainer.netlify.app">Ao vivo</a>.</em><br><br>
+  <strong><a href="https://ofertasdomesticas.pages.dev">Ofertas Domésticas</a></strong> — My own data-driven product showcase (HTML, CSS, JavaScript, SEO) published on Cloudflare Pages. <a href="https://ofertasdomesticas.pages.dev">Live</a>.<br>
+  <em>Vitrine própria de produtos orientada a dados (HTML, CSS, JavaScript, SEO), publicada no Cloudflare Pages. <a href="https://ofertasdomesticas.pages.dev">Ao vivo</a>.</em><br><br>
+  <strong><a href="https://robsonlsantos.com">Portfolio / Portfólio</a></strong> — My bilingual portfolio website (PT/EN) with light/dark theme and project case modals. <a href="https://github.com/robson-luiz/portfolio">Code / Código</a>.<br>
+  <em>Meu portfólio bilíngue (PT/EN) com tema claro/escuro e modais de case dos projetos.</em>
 </p>
 
 <!-- Operational Systems -->
