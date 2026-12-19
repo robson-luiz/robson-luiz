@@ -14,8 +14,16 @@
 
 <!-- Title -->
 <h1 align="center">About Me / Sobre Mim</h1>
-<p align="center">Web developer with 8 years of experience in PHP, Laravel, Tailwind CSS, MySQL, HTML5, CSS3, Bootstrap and Javascript, building systems like FM System and Websites. As a freelancer, I develop solutions and provide technical support with PHP for <a href="https://celke.com.br/" target="_blank">Celke</a>'s students, while also editing video lessons. <strong>I leverage AI tools like GitHub Copilot, Cursor Editor, and Windsurf to enhance productivity and accelerate development cycles</strong>, staying current with emerging technologies and innovative solutions. My recent projects are studies to showcase skills, complementing private freelance work.</p>
-<p align="center">Desenvolvedor web com 8 anos de experiência em PHP, Laravel, Tailwind CSS, MySQL, HTML5, CSS3, Bootstrap e Javascript, construindo sistemas como FM System e Websites. Como freelancer, desenvolvo soluções e ofereço suporte técnico com PHP para os alunos da <a href="https://celke.com.br/" target="_blank">Celke</a>, além de editar videoaulas. <strong>Utilizo ferramentas de IA como GitHub Copilot, Cursor Editor e Windsurf para potencializar a produtividade e acelerar os ciclos de desenvolvimento</strong>, mantendo-me atualizado com tecnologias emergentes e soluções inovadoras. Meus projetos recentes são estudos para demonstrar habilidades, complementando trabalhos freelancers privados.</p>
+<div align="center">
+
+Web developer with 9 years of experience in PHP, Laravel, Tailwind CSS, MySQL, HTML5, CSS3, Bootstrap and JavaScript, building systems like FM System and websites. From January 2020 to March 2026, I provided remote services to Celke: video-lesson editing, student support, internal systems and the Celke website — and, over time, the new educational platform in Laravel, developed between 2024 and 2025 and put into production for students. **I use AI tools such as GitHub Copilot (including Claude Sonnet models), ChatGPT, Gemini and Grok to enhance productivity, always reviewing the generated code.** My recent projects are studies to showcase skills, complementing private freelance work.
+
+</div>
+<div align="center">
+
+Desenvolvedor web com 9 anos de experiência em PHP, Laravel, Tailwind CSS, MySQL, HTML5, CSS3, Bootstrap e JavaScript, construindo sistemas como o FM System e websites. De janeiro de 2020 a março de 2026, prestei serviços remotamente à Celke: edição de videoaulas, suporte aos alunos, sistemas internos e o site da Celke — e, com o tempo, a nova plataforma educacional em Laravel, desenvolvida entre 2024 e 2025 e colocada em produção para os alunos. **Utilizo ferramentas de IA como GitHub Copilot (incluindo modelos Claude Sonnet), ChatGPT, Gemini e Grok para potencializar a produtividade, sempre revisando o código gerado.** Meus projetos recentes são estudos para demonstrar habilidades, complementando trabalhos freelancers privados.
+
+</div>
 
 <!-- Technical Skills -->
 <h3 align="center"><strong>Technical Skills / Habilidades Técnicas: 💻</strong></h3>
@@ -51,12 +59,6 @@
 <p align="center">
   <a href="https://github.com/features/copilot" target="_blank">
     <img height="30" src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Copilot">
-  </a>
-  <a href="https://www.cursor.so/" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/Cursor_AI-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor AI">
-  </a>
-  <a href="https://windsurf.ai/" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/Windsurf_AI-0066CC?style=for-the-badge&logo=artificial-intelligence&logoColor=white" alt="Windsurf AI">
   </a>
   <a href="https://openai.com/chatgpt" target="_blank">
     <img height="30" src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
